@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#174a86">
+<title>Giải mã bình đẳng giới | Trường THCS Lê Lợi</title>
+<style>
+:root{--blue:#174a86;--blue2:#2469aa;--gold:#ffc94a;--pink:#e94e79;--ink:#20334a;--paper:#f5f9ff;--mint:#e8f7f1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+a{color:inherit}.topbar{background:#123b70;color:white;text-align:center;padding:8px 16px;font-size:.9rem;letter-spacing:.2px}
+header{position:relative;min-height:620px;background:linear-gradient(180deg,rgba(8,32,65,.02),rgba(8,32,65,.08)),url('assets/banner-hoc-sinh-pa-co.png') center 38%/cover no-repeat;color:white;display:flex;align-items:flex-end}
+.hero{width:min(1240px,94%);margin:0 auto 82px;padding:12px 0;max-width:1240px;text-align:center}.hero h1{max-width:1040px;margin:0 auto;padding:11px 18px;background:rgba(13,43,78,.76);border:1px solid rgba(255,255,255,.28);border-radius:16px;font-size:clamp(1.15rem,2.65vw,2.25rem);line-height:1.18;letter-spacing:.1px;text-wrap:balance}.hero-actions{position:absolute;left:3%;bottom:22px;display:flex;gap:10px;flex-wrap:wrap}.hero p{display:none}.eyebrow{display:none}.eyebrow{display:inline-block;background:var(--gold);color:#533d00;font-weight:800;padding:6px 14px;border-radius:30px}
+h1{font-size:clamp(1.9rem,4.2vw,3.5rem);line-height:1.14;max-width:900px;margin:18px 0 12px;text-shadow:0 3px 14px #10294d}
+.hero p{font-size:1.1rem;max-width:720px;margin:0 0 24px}.btn{display:inline-block;border:0;border-radius:30px;padding:12px 20px;background:var(--gold);color:#27344a;font-weight:800;text-decoration:none;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}.btn.secondary{background:white;color:var(--blue);border:1px solid #d9e5f5}
+nav{position:sticky;top:0;z-index:10;background:white;box-shadow:0 3px 14px #183d6814;display:flex;justify-content:center;gap:6px;flex-wrap:wrap;padding:9px 12px}
+nav a{text-decoration:none;color:var(--blue);font-weight:700;padding:8px 12px;border-radius:20px;font-size:.94rem}nav a:hover{background:#eaf2ff}
+main{width:min(1120px,92%);margin:34px auto 70px}.section{margin:30px 0 42px;scroll-margin-top:85px}.section-head{text-align:center;margin-bottom:22px}.section-head .kicker{color:var(--pink);font-weight:800;text-transform:uppercase;letter-spacing:1px;font-size:.82rem}.section-head h2{color:var(--blue);font-size:clamp(1.55rem,3vw,2.25rem);margin:4px 0}.section-head p{margin:0 auto;max-width:760px;color:#5c6d82}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:white;border-radius:18px;padding:22px;box-shadow:0 8px 26px #1a4a7a0d;border:1px solid #e5edf7}.icon{font-size:2rem}.card h3{margin:8px 0;color:var(--blue)}.card p{margin:0;color:#586a7d}
+.callout{background:linear-gradient(120deg,#e8f3ff,#fff6df);border-left:5px solid var(--gold);padding:20px 24px;border-radius:14px;margin:20px 0}
+.reader{background:#102b4e;padding:14px;border-radius:20px;box-shadow:0 12px 35px #102b4e26}.reader iframe{width:100%;height:650px;border:0;border-radius:12px;background:white}.reader-note{color:#dceaff;font-size:.9rem;padding:8px 6px 0}
+.pdfbox{background:white;border:1px solid #dce7f4;border-radius:18px;padding:18px}.pdfbox iframe,.pdfbox object{display:block;width:100%;height:650px;border:0;border-radius:10px;background:#edf2f8}.pdf-actions{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+.quiz{background:white;border-radius:20px;padding:24px;box-shadow:0 8px 26px #1a4a7a0d}.question{padding:16px 0;border-bottom:1px solid #edf1f7}.question:last-of-type{border:0}.question h3{font-size:1.04rem;margin:0 0 10px;color:#244b77}.option{display:block;margin:8px 0;padding:9px 12px;border:1px solid #dce6f2;border-radius:10px;cursor:pointer}.option:hover{background:#f2f7ff}.option input{margin-right:8px;accent-color:var(--blue)}#quizResult{margin-top:16px;padding:14px;border-radius:12px;background:#eef6ff;display:none;font-weight:700}
+.commitment{background:linear-gradient(135deg,#174a86,#2774b7);color:white;border-radius:20px;padding:28px}.commitment h2{margin-top:0}.commitment textarea{width:100%;min-height:110px;border:0;border-radius:12px;padding:14px;font:inherit;resize:vertical}.commitment button{margin-top:12px}.saved{margin-top:10px;color:#fff4c7;font-weight:700;display:none}
+footer{background:#102f55;color:#e8f2ff;text-align:center;padding:28px 16px}footer strong{color:#ffdc79}.small{font-size:.9rem;color:#61758b}
+@media(max-width:800px){.cards{grid-template-columns:1fr}.reader iframe,.pdfbox iframe,.pdfbox object{height:480px}header{min-height:560px;background-position:58% 38%}.hero{margin-bottom:72px;padding:10px 0}.hero h1{max-width:100%;font-size:clamp(1.05rem,3.4vw,1.7rem)}.hero-actions{left:3%;right:3%;bottom:16px}nav{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}nav a{white-space:nowrap}}
+@media(max-width:480px){.reader iframe,.pdfbox iframe,.pdfbox object{height:390px}.quiz{padding:16px}.card{padding:18px}header{min-height:520px;background-position:56% 38%}.hero{margin-bottom:62px;padding:8px 0}.hero h1{padding:9px 11px;font-size:1.05rem;line-height:1.2}.hero-actions{bottom:12px;gap:8px}.hero-actions .btn{padding:10px 15px;font-size:.9rem}}
+
+.game-embed-wrap{width:100%;background:#fff;border:1px solid #e7e1f4;border-radius:22px;padding:10px;box-shadow:0 14px 36px rgba(52,38,105,.12);overflow:hidden}
+.game-embed-wrap iframe{display:block;width:100%;height:900px;border:0;border-radius:15px;background:#f8f7ff}
+.game-open-link{text-align:center;margin:14px 0 0;color:#5d5875}
+.game-open-link a{color:#5b43c6;font-weight:800;text-decoration:underline}
+@media(max-width:700px){.game-embed-wrap{padding:5px;border-radius:15px}.game-embed-wrap iframe{height:820px;border-radius:11px}}
+
+.intro-video{margin:30px 0 8px}.video-reader iframe{height:650px}.video-reader-intro iframe{height:440px}
+@media(max-width:800px){.video-reader iframe{height:480px}.video-reader-intro iframe{height:360px}}
+@media(max-width:480px){.video-reader iframe{height:390px}.video-reader-intro iframe{height:280px}}
+</style>
+</head>
+<body>
+<div class="topbar">TRƯỜNG THCS LÊ LỢI · XÃ A LƯỚI 2 · THÀNH PHỐ HUẾ</div>
+<header>
+  <div class="hero">
+    <h1>GIẢI MÃ BÌNH ĐẲNG GIỚI - CÙNG HỌC TẬP, CÙNG TÔN TRỌNG, CÙNG TOẢ SÁNG</h1>
+    <div class="hero-actions">
+      <a class="btn" href="#truyen">📖 Truyện tranh</a>
+      <a class="btn secondary" href="#thu-thach">✨ Thử sức ngay</a>
+    </div>
+  </div>
+</header>
+<nav aria-label="Điều hướng chính">
+  <a href="#gioi-thieu">Giới thiệu</a><a href="#truyen">Đọc truyện</a><a href="#video">Video</a><a href="#tai-lieu">Tài liệu PDF</a><a href="#kien-thuc">Góc kiến thức</a><a href="#game-binh-dang-gioi">🎮 GAME</a>
+      <a href="#loi-nhan">Lời nhắn gửi</a><a href="#thu-thach">Trắc nghiệm</a><a href="#cam-ket">Cam kết</a>
+</nav>
+<main>
+<section class="section" id="gioi-thieu">
+ <div class="section-head"><div class="kicker">Thông điệp của cuộc thi</div><h2>Mọi ước mơ đều xứng đáng được tôn trọng và chắp cánh</h2><p>Cùng nhận diện định kiến giới, xây dựng môi trường học đường an toàn, thân thiện và bình đẳng.</p></div>
+ <div class="cards">
+  <article class="card"><div class="icon">📚</div><h3>Quyền học tập</h3><p>Mọi trẻ em đều có cơ hội đến trường, tiếp cận tri thức và phát triển năng lực của bản thân.</p></article>
+  <article class="card"><div class="icon">⚖️</div><h3>Cơ hội bình đẳng</h3><p>Không áp đặt giới hạn ước mơ, môn học hay nghề nghiệp chỉ vì một người là bạn nam hay bạn nữ.</p></article>
+  <article class="card"><div class="icon">🤝</div><h3>Tôn trọng và đồng hành</h3><p>Lắng nghe, chia sẻ, khích lệ bạn bè và cùng nhau tạo nên tập thể không có định kiến.</p></article>
+ </div>
+ <div class="callout"><b>Thông điệp:</b> Bình đẳng giới không có nghĩa là mọi người phải giống nhau; đó là việc mọi người đều được tôn trọng, có cơ hội công bằng và được phát triển theo khả năng, nguyện vọng của mình.</div>
+ <div class="intro-video">
+  <div class="section-head"><div class="kicker">Video giới thiệu</div><h2>🎬 Cùng lan tỏa thông điệp bình đẳng giới</h2><p>Mời thầy cô và các em học sinh theo dõi video giới thiệu về cuộc thi.</p></div>
+  <div class="reader video-reader video-reader-intro">
+   <iframe src="https://drive.google.com/file/d/1zaCeFRFp4d-i-g6aMKXzrF4bniw8uFty/preview" title="Video giới thiệu – Trường THCS Lê Lợi" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy" referrerpolicy="no-referrer"></iframe>
+   <div class="reader-note">Nếu khung video không phát, thầy cô và các em hãy <a href="https://drive.google.com/file/d/1zaCeFRFp4d-i-g6aMKXzrF4bniw8uFty/view" target="_blank" rel="noopener noreferrer" style="color:#ffdf83">mở video trực tiếp trên Google Drive</a>.</div>
+  </div>
+ </div>
+</section>
+
+
+
+<section class="section" id="video">
+ <div class="section-head"><div class="kicker">Góc xem và cảm nhận</div><h2>🎬 Video – Cùng lan tỏa thông điệp bình đẳng giới</h2><p>Cùng theo dõi video, suy ngẫm về những điều em vừa xem và chia sẻ hành động thiết thực để xây dựng môi trường học đường bình đẳng, tôn trọng.</p></div>
+ <div class="reader video-reader">
+  <iframe src="https://drive.google.com/file/d/1yLn_UJ0hYx_zQFYNoRMv5uB5KsQRzqEg/preview" title="Video bình đẳng giới – Trường THCS Lê Lợi" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy" referrerpolicy="no-referrer"></iframe>
+  <div class="reader-note">Không xem được trong khung nhúng? <a href="https://drive.google.com/file/d/1yLn_UJ0hYx_zQFYNoRMv5uB5KsQRzqEg/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="color:#ffdf83">Nhấn vào đây để mở video trên Google Drive</a>.</div>
+ </div>
+ <div class="callout"><b>Lưu ý về quyền truy cập:</b> Trong Google Drive, chủ sở hữu cần chọn Chia sẻ và cấp quyền <b>Người xem</b> cho người xem dự kiến. Nếu muốn mọi người có liên kết đều xem được, hãy chọn “Bất kỳ ai có đường liên kết – Người xem” nếu chính sách tài khoản trường học cho phép.</div>
+ <div class="callout"><b>Câu hỏi sau khi xem:</b> Video gợi cho em suy nghĩ gì về quyền học tập, lựa chọn ước mơ và cơ hội phát triển của mỗi bạn nam, bạn nữ? Em có thể làm gì để lan tỏa thông điệp ấy trong lớp mình?</div>
+</section>
+
+<section class="section" id="truyen">
+ <div class="section-head"><div class="kicker">Tác phẩm trọng tâm</div><h2>Truyện tranh “Giải mã định kiến”</h2><p>Theo chân Mai Linh và các bạn trong hành trình nhận diện định kiến, đối thoại với gia đình, bảo vệ quyền học tập và lan tỏa ước mơ.</p></div>
+ <div class="reader">
+  <iframe src="https://heyzine.com/flip-book/a34eb7abf8.html" title="Truyện tranh Giải mã định kiến trên Heyzine" allowfullscreen loading="lazy"></iframe>
+  <div class="reader-note">Nếu sách không hiển thị, hãy mở trực tiếp tại <a href="https://heyzine.com/flip-book/a34eb7abf8.html" target="_blank" rel="noopener" style="color:#ffdf83">trang đọc Heyzine</a>.</div>
+ </div>
+</section>
+
+
+
+<section class="section" id="tai-lieu">
+ <div class="section-head"><div class="kicker">Tài liệu học tập</div><h2>Đọc và tải bản PDF</h2><p>Bản PDF gồm 39 trang truyện tranh “Giải mã định kiến”, dùng để đọc, thảo luận nhóm hoặc sinh hoạt chủ đề.</p></div>
+ <div class="pdfbox">
+  <div class="pdf-actions"><a class="btn" href="assets/truyen-tranh-giai-ma-dinh-kien.pdf" target="_blank">📄 Mở PDF toàn màn hình</a><a class="btn secondary" href="assets/truyen-tranh-giai-ma-dinh-kien.pdf" download>⬇ Tải tài liệu PDF</a></div>
+  <object data="assets/truyen-tranh-giai-ma-dinh-kien.pdf#toolbar=1&navpanes=0" type="application/pdf" aria-label="Bản PDF truyện tranh Giải mã định kiến">
+   <p>Trình duyệt chưa hỗ trợ xem PDF trực tiếp. Thầy cô và học sinh có thể <a href="assets/truyen-tranh-giai-ma-dinh-kien.pdf" target="_blank" rel="noopener">mở tài liệu PDF tại đây</a>.</p>
+  </object>
+  <p class="small">Nếu tài liệu chưa hiển thị trong khung, hãy chọn “Mở PDF toàn màn hình” hoặc “Tải tài liệu PDF”.</p>
+ </div>
+</section>
+
+<section class="section" id="kien-thuc">
+ <div class="section-head"><div class="kicker">Cùng hiểu đúng</div><h2>Góc kiến thức bình đẳng giới</h2><p>Những điều học sinh có thể thực hiện mỗi ngày ở lớp học, gia đình và cộng đồng.</p></div>
+ <div class="cards">
+  <article class="card"><div class="icon">🔍</div><h3>Nhận diện định kiến</h3><p>Định kiến giới là những suy nghĩ, quan niệm khuôn mẫu áp đặt về khả năng, vai trò hoặc việc nên làm của nam và nữ.</p></article>
+  <article class="card"><div class="icon">💬</div><h3>Thay đổi nhận thức</h3><p>Đánh giá mỗi người bằng năng lực, sở thích và nỗ lực; không trêu chọc hay giới hạn bạn bè vì giới tính.</p></article>
+  <article class="card"><div class="icon">🌟</div><h3>Trao cơ hội</h3><p>Khuyến khích tất cả học sinh tham gia học tập, thể thao, khoa học, nghệ thuật và hoạt động tập thể.</p></article>
+ </div>
+ <div class="callout"><b>Gợi ý thảo luận:</b> “Con gái không giỏi Toán”, “Con trai không nên làm công việc chăm sóc” – đây có phải là nhận định công bằng không? Vì sao? Hãy đưa ra ví dụ thực tế để cùng trao đổi.</div>
+</section>
+
+<section class="section" id="loi-nhan">
+ <div class="section-head"><div class="kicker">Thông điệp dành cho mỗi chúng ta</div><h2>Lời nhắn gửi đến bạn nam và bạn nữ</h2><p>Mỗi người đều có giá trị riêng và xứng đáng được tôn trọng, trao cơ hội bình đẳng để học tập, phát triển và tỏa sáng.</p></div>
+ <div class="cards message-cards">
+  <article class="card">
+   <div class="icon">💙</div><h3>Lời nhắn gửi đến bạn nam</h3>
+   <p><b>GỬI CÁC BẠN NAM!</b></p>
+   <p>Bình đẳng giới không có nghĩa là nam và nữ phải giống nhau, mà là mọi người đều được tôn trọng, yêu thương và có cơ hội phát triển như nhau. Hãy là những chàng trai biết sẻ chia, tôn trọng sự khác biệt, không định kiến, không phân biệt đối xử và luôn sẵn sàng bảo vệ quyền bình đẳng của các bạn nữ.</p>
+   <div class="callout"><b>Hãy nhớ:</b> Tôn trọng phụ nữ không làm các bạn kém mạnh mẽ, mà chính là biểu hiện của một người đàn ông văn minh và có trách nhiệm!</div>
+  </article>
+  <article class="card">
+   <div class="icon">💗</div><h3>Lời nhắn gửi đến bạn nữ</h3>
+   <p><b>GỬI CÁC BẠN NỮ!</b></p>
+   <p>Các bạn hãy luôn tự tin vào giá trị và khả năng của bản thân. Đừng để những định kiến giới hạn ước mơ, đừng nghĩ rằng có những việc chỉ dành riêng cho nam giới. Hãy mạnh dạn thể hiện tiếng nói, theo đuổi đam mê, học tập và phát triển năng lực của mình.</p>
+   <div class="callout"><b>Hãy nhớ:</b> Bạn xứng đáng được tôn trọng, được yêu thương, được trao cơ hội và bình đẳng trong mọi lĩnh vực. Hãy tự tin tỏa sáng theo cách riêng của mình!</div>
+  </article>
+ </div>
+</section>
+
+<section class="section" id="thu-thach">
+ <div class="section-head"><div class="kicker">Sân chơi tương tác</div><h2>Thử thách: Bạn hiểu về bình đẳng giới đến đâu?</h2><p>Chọn một đáp án đúng cho mỗi câu hỏi. Sau đó nhấn “Nộp bài” để xem kết quả và lời giải thích.</p></div>
+ <div class="quiz" id="quiz">
+  <div class="question"><h3>1. Bình đẳng giới trong học tập có nghĩa là gì?</h3>
+   <label class="option"><input type="radio" name="q1" value="a"> Chỉ học sinh có thành tích cao mới được tham gia hoạt động.</label>
+   <label class="option"><input type="radio" name="q1" value="b"> Mọi học sinh đều có cơ hội học tập và phát triển năng lực.</label>
+   <label class="option"><input type="radio" name="q1" value="c"> Nam và nữ phải chọn cùng một môn học.</label></div>
+  <div class="question"><h3>2. Khi nghe câu “Con gái không phù hợp với môn Tin học”, em nên làm gì?</h3>
+   <label class="option"><input type="radio" name="q2" value="a"> Đồng tình vì đó là quan niệm lâu nay.</label>
+   <label class="option"><input type="radio" name="q2" value="b"> Chế giễu bạn có sở thích học Tin học.</label>
+   <label class="option"><input type="radio" name="q2" value="c"> Giải thích rằng năng lực phụ thuộc vào sở thích, cơ hội và nỗ lực, không quyết định bởi giới tính.</label></div>
+  <div class="question"><h3>3. Hành động nào thể hiện sự tôn trọng bạn bè?</h3>
+   <label class="option"><input type="radio" name="q3" value="a"> Lắng nghe ý kiến và không trêu chọc vì khác biệt.</label>
+   <label class="option"><input type="radio" name="q3" value="b"> Chỉ giao việc lãnh đạo cho các bạn nam.</label>
+   <label class="option"><input type="radio" name="q3" value="c"> Ngăn bạn nữ tham gia hoạt động thể thao.</label></div>
+  <div class="question"><h3>4. Khi một người bạn có nguy cơ phải nghỉ học vì hoàn cảnh khó khăn, em nên làm gì?</h3>
+   <label class="option"><input type="radio" name="q4" value="a"> Cho rằng đó là việc riêng của bạn.</label>
+   <label class="option"><input type="radio" name="q4" value="b"> Chia sẻ, động viên và báo với thầy cô để tìm cách hỗ trợ phù hợp.</label>
+   <label class="option"><input type="radio" name="q4" value="c"> Tránh tiếp xúc với bạn.</label></div>
+  <div class="question"><h3>5. Cách ứng xử phù hợp trên không gian mạng là gì?</h3>
+   <label class="option"><input type="radio" name="q5" value="a"> Bình luận xúc phạm người có ý kiến khác mình.</label>
+   <label class="option"><input type="radio" name="q5" value="b"> Chia sẻ thông tin chưa kiểm chứng.</label>
+   <label class="option"><input type="radio" name="q5" value="c"> Bình tĩnh, tôn trọng, kiểm chứng thông tin và không lan truyền nội dung phân biệt đối xử.</label></div>
+  <button class="btn" type="button" onclick="gradeQuiz()">Nộp bài và xem kết quả</button>
+  <button class="btn secondary" type="button" onclick="resetQuiz()">Làm lại</button>
+  <div id="quizResult" role="status" aria-live="polite"></div>
+ </div>
+</section>
+
+
+<section class="section" id="game-binh-dang-gioi">
+ <div class="section-heading">
+  <h2>🎮 GAME GIẢI MÃ BÌNH ĐẲNG GIỚI</h2>
+  <p>Em hãy tham gia trò chơi, suy nghĩ và lựa chọn đáp án để khám phá những thông điệp ý nghĩa về bình đẳng giới.</p>
+ </div>
+ <div class="game-embed-wrap">
+  <iframe src="assets/game-binh-dang-gioi.html" title="Game Giải Mã Bình Đẳng Giới"
+   loading="lazy" allow="fullscreen" allowfullscreen></iframe>
+ </div>
+ <p class="game-open-link">Nếu trò chơi chưa hiển thị đầy đủ, em hãy
+  <a href="assets/game-binh-dang-gioi.html" target="_blank" rel="noopener">mở trò chơi trong cửa sổ mới</a>.</p>
+</section>
+
+<section class="section" id="cam-ket">
+ <div class="commitment">
+  <h2>💚 Cam kết hành động của em</h2>
+  <p>Hãy viết một việc cụ thể em sẽ làm để góp phần xây dựng lớp học bình đẳng, an toàn và thân thiện.</p>
+  <textarea id="promise" placeholder="Ví dụ: Em sẽ không trêu chọc bạn vì giới tính, luôn lắng nghe và khuyến khích mọi bạn tham gia hoạt động..."></textarea>
+  <button class="btn" type="button" onclick="savePromise()">Lưu cam kết trên trang</button>
+  <div class="saved" id="savedMsg">Cảm ơn em! Cam kết đã được ghi nhận trên trang này. Hãy cùng thực hiện nhé! 🌱</div>
+ </div>
+</section>
+</main>
+<footer>
+ <strong>CUỘC THI VỀ BÌNH ĐẲNG GIỚI</strong><br>
+ Trường THCS Lê Lợi · Xã A Lưới 2 · Thành phố Huế<br>
+ <span class="small" style="color:#c8d9ee">Tôn trọng sự khác biệt – Trao cơ hội công bằng – Chắp cánh mọi ước mơ.</span>
+</footer>
+<script>
+const answers={q1:"b",q2:"c",q3:"a",q4:"b",q5:"c"};
+const explanations=[
+"Đúng. Mọi học sinh đều có quyền học tập và phát triển năng lực.",
+"Đúng. Không có môn học hay nghề nghiệp nào chỉ dành riêng cho một giới.",
+"Đúng. Tôn trọng, lắng nghe và không phân biệt đối xử là cách ứng xử tích cực.",
+"Đúng. Chia sẻ và tìm kiếm sự hỗ trợ giúp bạn có thêm cơ hội tiếp tục đến trường.",
+"Đúng. Ứng xử văn minh trên mạng góp phần lan tỏa thông điệp bình đẳng."
+];
+function gradeQuiz(){
+ let score=0,answered=0,details=[];
+ for(let i=1;i<=5;i++){let chosen=document.querySelector('input[name="q'+i+'"]:checked');if(chosen){answered++;if(chosen.value===answers["q"+i])score++;}}
+ const box=document.getElementById('quizResult');box.style.display='block';
+ if(answered<5){box.innerHTML='Em đã trả lời '+answered+'/5 câu. Hãy hoàn thành tất cả câu hỏi để xem kết quả nhé!';return;}
+ for(let i=0;i<5;i++)details.push((i+1)+'. '+explanations[i]);
+ let praise=score===5?'Xuất sắc! Em đã nắm rất tốt thông điệp bình đẳng giới.':score>=3?'Khá tốt! Hãy đọc lại những câu chưa đúng và tiếp tục lan tỏa điều tích cực.':'Đừng nản lòng! Em hãy xem lại truyện tranh và thử sức thêm lần nữa.';
+ box.innerHTML='Kết quả: '+score+'/5 câu đúng. '+praise+'<br><br>'+details.join('<br>');
+}
+function resetQuiz(){document.querySelectorAll('#quiz input').forEach(x=>x.checked=false);let r=document.getElementById('quizResult');r.style.display='none';r.innerHTML='';}
+function savePromise(){let v=document.getElementById('promise').value.trim();let m=document.getElementById('savedMsg');if(!v){alert('Em hãy viết cam kết trước khi lưu nhé!');return;}m.style.display='block';}
+</script>
+</body>
+</html>

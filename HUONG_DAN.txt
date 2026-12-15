@@ -1,0 +1,14 @@
+CUỘC THI VỀ BÌNH ĐẲNG GIỚI – TRƯỜNG THCS LÊ LỢI
+
+Cách sử dụng:
+1. Giải nén toàn bộ thư mục.
+2. Mở file index.html bằng Chrome, Edge hoặc Firefox.
+3. Cần giữ nguyên thư mục assets cạnh index.html để ảnh và PDF hiển thị.
+4. Khu vực truyện tranh Heyzine cần có kết nối Internet.
+5. Để đưa lên mạng, tải toàn bộ nội dung trong thư mục này lên hosting/web server (ví dụ GitHub Pages hoặc hosting của trường).
+
+Trang có banner ảnh cổng trường, flipbook Heyzine, mục video nhúng từ Google Drive, PDF 39 trang, góc kiến thức,
+trắc nghiệm tương tác 5 câu và phần cam kết của học sinh.
+
+Lưu ý video: Nếu không phát được trong trang, kiểm tra cài đặt chia sẻ Google Drive;
+đặt quyền Người có đường liên kết (Viewer) hoặc quyền phù hợp với học sinh.
